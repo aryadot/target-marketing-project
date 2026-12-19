@@ -1,0 +1,17 @@
+ipython
+jupyterlab
+loguru
+matplotlib
+notebook
+numpy
+pandas
+pip
+pytest
+python-dotenv
+ruff
+scikit-learn>=1.0
+scipy
+seaborn
+tqdm
+typer
+-e .

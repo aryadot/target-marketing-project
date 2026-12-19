@@ -1,0 +1,52 @@
+{
+  "model": "Logistic regression, capped continuous predictors, reweighing on Partner status",
+  "input": "raw customer rows with the same columns as marketing_campaign.csv (ID and Response optional)",
+  "output": "probability of accepting the campaign, rank, and whether to contact (top 40%)",
+  "predictors": [
+    "Income",
+    "Kidhome",
+    "Teenhome",
+    "Recency",
+    "MntWines",
+    "MntFruits",
+    "MntMeatProducts",
+    "MntFishProducts",
+    "MntSweetProducts",
+    "MntGoldProds",
+    "NumDealsPurchases",
+    "NumWebPurchases",
+    "NumCatalogPurchases",
+    "NumStorePurchases",
+    "NumWebVisitsMonth",
+    "Complain",
+    "Is_Partnered",
+    "Age",
+    "Tenure_Days",
+    "Total_Spend",
+    "Total_Purchases",
+    "Total_Prev_Accepted",
+    "Edu_Graduation",
+    "Edu_Master",
+    "Edu_PhD",
+    "Lives_Alone",
+    "Income_per_Person"
+  ],
+  "contact_threshold": 0.05340302536455643,
+  "baseline_test_metrics": {
+    "PR-AUC": 0.6707536694545709,
+    "ROC-AUC": 0.8902305908036566,
+    "Precision": 0.6444444444444445,
+    "Recall": 0.4603174603174603,
+    "F1": 0.5370370370370371,
+    "Log loss": 0.2754137323131985,
+    "Top-40% capture": 0.8888888888888888
+  },
+  "versions": {
+    "python": "3.13.11",
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "created": "2026-12-13 23:32"
+}
